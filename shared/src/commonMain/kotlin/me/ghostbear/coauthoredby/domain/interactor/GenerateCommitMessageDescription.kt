@@ -21,7 +21,7 @@ class GenerateCommitMessageDescription(private val usersDataSource: UsersDataSou
                             }
                         }
                         .awaitAll()
-                        .joinToString("\n") { (username, user) ->
+                        .joinToString("\n") { [username, user] ->
                             if (user == null) return@joinToString "Co-authored-by: $username"
                             "Co-authored-by: ${user.name ?: username} <${user.id}+${user.login}@users.noreply.github.com>"
                         }

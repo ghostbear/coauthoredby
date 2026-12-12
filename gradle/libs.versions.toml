@@ -6,7 +6,7 @@ junit = "4.13.2"
 kotlin = "2.4.21"
 kotlin-wrappers = "2026.9.1"
 ktor = "3.6.2"
-material3 = "1.12.0-alpha03"
+material3 = "1.13.0"
 kotlinx-serialization = "1.13.0"
 metro = "1.4.3"
 
